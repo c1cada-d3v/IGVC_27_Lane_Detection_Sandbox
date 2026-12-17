@@ -7,7 +7,7 @@
 using namespace cv;
 using namespace std;
 
-// Borrowed test script from OpenCV, cv::VideoCapture Class Reference
+// Borrowed test script directly from OpenCV tutorials, cv::VideoCapture Class Reference
 int main(int, char**)
 {
     Mat frame;
