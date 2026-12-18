@@ -1,3 +1,0 @@
-C:/Users/meppf/Downloads/igvcopencv/build/CMakeFiles/app.dir
-C:/Users/meppf/Downloads/igvcopencv/build/CMakeFiles/ALL_BUILD.dir
-C:/Users/meppf/Downloads/igvcopencv/build/CMakeFiles/ZERO_CHECK.dir
