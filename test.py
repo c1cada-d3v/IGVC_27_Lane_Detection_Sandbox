@@ -1,7 +1,7 @@
 import numpy as np
 import cv2 as cv
 
-# Staring with:
+# Starting with:
 # https://docs.opencv.org/5.0/py_tutorials/py_gui/py_video_display/py_video_display.html
 
 cap = cv.VideoCapture(0)
